@@ -1,4 +1,4 @@
-## HTML5 Desenvolvimento Web Básico
+## HTML 5 - Desenvolvimento Web Básico
 
 Escopo
 ---
