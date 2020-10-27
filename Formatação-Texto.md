@@ -175,6 +175,41 @@ _Saída:_
 <h2>Meu Titulo H2</h2> 
 <h3>Meu Titulo H3</h3> 
 
+## Linha Horizontal
+* Imprime uma linha horizontal, utilizada para definir uma mudança no conteúdo.
+
+_Exemplo:_
+
+```
+Linha Horizontal<hr /> 
+```
+
+_Saída:_
+
+Linha Horizontal<hr /> 
+
+## Span
+* Define uma seção no texto. Não tem efeito na formatação, utilizado muito com o CSS.
+
+_Exemplo:_
+
+```
+<span>Texto Span</span> 
+```
+
+_Saída:_
+
+<span>Texto Span</span> 
+
+##  Bdo
+* Podemos utilizar para definir que o texto deverá ser renderizado em uma determinada direção.
+* O atributo “dir” no exemplo acima tem o valor “rtl” (Right to Left - direita para esquerda), indicando que o texto será renderizado nesta direção.
+
+_Exemplo:_
+
+```
+<bdo dir="rtl" >Meu Texto</bdo>
+```
 
 
 
