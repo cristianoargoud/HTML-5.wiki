@@ -30,17 +30,153 @@ _Exemplo:_
 <!-- nada aqui será interpretado pelo navegador -->
 ```
 
-
 ## Negrito
+* Deixa o texto em negrito. A tag semântica do negrito é: `<strong>`.
 
 _Exemplo:_
 
 ```
-Frase em <b>Negrito</b>
+Meu texto em <b>Negrito</b>
 ```
 
 _Saída:_
 
-Frase em <b>Negrito</b>
+Meu texto em <b>Negrito</b>
+
+## Itálico
+* Deixa o texto em itálico. A tag semântica do itálico é: `<em>`.
+
+_Exemplo:_
+
+```
+Meu texto em <i>Itálico</i>
+```
+
+_Saída:_
+
+Meu texto em <i>Itálico</i>
+
+## Sublinhado
+* Deixa o texto sublinhado. Indica um texto que foi inserido.
+
+_Exemplo:_
+
+```
+Meu texto <ins>Sublinhado</ins>
+```
+
+_Saída:_
+
+Meu texto <ins>Sublinhado</ins>
+
+## Riscado
+* Deixa o texto riscado.
+
+_Exemplo:_
+
+```
+Meu texto <del>Riscado</del>
+```
+
+_Saída:_
+
+Meu texto <del>Riscado</del>
+
+## Pequeno
+* Deixa um texto pequeno.
+
+_Exemplo:_
+
+```
+Meu texto <small>Pequeno</small>
+```
+
+## Acima
+* Deixa o texto um pouco acima do texto comum.
+
+_Exemplo:_
+
+```
+Meu texto <sup>Acima</sup>
+```
+
+_Saída:_
+
+Meu texto <sup>Acima</sup>
+
+## Abaixo
+* Deixa o texto um pouco abaixo do texto comum.
+
+_Exemplo:_
+
+```
+Meu texto <sub>Abaixo</sub>
+```
+
+_Saída:_
+
+Meu texto <sub>Abaixo</sub>
+
+## Citação
+* Marca uma citação.
+
+_Exemplo:_
+
+```
+Meu texto <q>Citação</q>
+```
+
+_Saída:_
+
+Meu texto <q>Citação</q>
+
+## Parágrafo
+* Define um parágrafo.
+
+_Exemplo:_
+
+```
+Meu texto <p>Parágrafo</p>
+```
+
+_Saída:_
+
+Meu texto <p>Parágrafo</p>
+
+## Quebra de Linha
+* Indica que o navegador deve pular uma linha. 
+
+_Exemplo:_
+
+```
+Meu texto <br />Quebra de Linha
+```
+
+_Saída:_
+
+Meu texto <br />Quebra de Linha
+
+## Títulos
+* Define um título de um texto.
+* O título principal é definido pelo `<h1>`. Caso tenha um subtítulo, utilizaremos a tag `<h2>` até o `<h6>`.
+* Como H1 é o título principal e H2 indicaria o título de algum assunto de H1, a fonte de H2 é menor que H1, e assim por diante.
+
+_Exemplo:_
+
+```
+<h1>Meu Titulo H1</h1> 
+<h2>Meu Titulo H2</h2> 
+<h3>Meu Titulo H3</h3> 
+```
+
+_Saída:_
+
+<h1>Meu Titulo H1</h1> 
+<h2>Meu Titulo H2</h2> 
+<h3>Meu Titulo H3</h3> 
+
+
+
+
 
 
