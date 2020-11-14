@@ -1,3 +1,21 @@
+# Índice
+
+[1. Operadores Aritméticos](#operadores-aritm%C3%A9ticos)
+
+[2. Operador de Concatenação](#operador-de-concatena%C3%A7%C3%A3o) 
+
+[3. Operadores de Comparação](#operadores-de-compara%C3%A7%C3%A3o) 
+
+[4. Operadores Lógicos](#operadores-l%C3%B3gicos)
+
+[5. Operador Ternário](#operador-tern%C3%A1rio)
+
+[6. Tabela Verdade](#tabela-verdade)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+
+***
+
 ## Documento HTML 5 Básico
 
 _Exemplo:_
