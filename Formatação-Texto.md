@@ -1,18 +1,36 @@
 # Índice
 
-[1. Operadores Aritméticos](#operadores-aritm%C3%A9ticos)
+[1. Documento HTML 5 Básico](#documento-html-5-b%C3%A1sico)
 
-[2. Operador de Concatenação](#operador-de-concatena%C3%A7%C3%A3o) 
+[2. Comentários](#coment%C3%A1rios) 
 
-[3. Operadores de Comparação](#operadores-de-compara%C3%A7%C3%A3o) 
+[3. Negrito](#negrito) 
 
-[4. Operadores Lógicos](#operadores-l%C3%B3gicos)
+[4. Itálico](#it%C3%A1lico)
 
-[5. Operador Ternário](#operador-tern%C3%A1rio)
+[5. Sublinhado](#sublinhado)
 
-[6. Tabela Verdade](#tabela-verdade)
+[6. Riscado](#riscado)
 
-[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#php-fundamentos)
+[7. Pequeno](#pequeno)
+
+[8. Acima](#acima)
+
+[9. Abaixo](#abaixo)
+
+[10. Citação](#cita%C3%A7%C3%A3o)
+
+[11. Parágrafo](#par%C3%A1grafo)
+
+[12. Quebra de Linha](#quebra-de-linha)
+
+[13. Títulos](#t%C3%ADtulos)
+
+[13. Span](#span)
+
+[14. Bdo](#bdo)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
 ***
 
@@ -228,6 +246,13 @@ _Exemplo:_
 ```
 <bdo dir="rtl" >Meu Texto</bdo>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
+
+
+
 
 
 
