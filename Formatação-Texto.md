@@ -38,7 +38,7 @@
 
 _Exemplo:_
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -64,7 +64,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```html
 <!-- nada aqui será interpretado pelo navegador -->
 ```
 
@@ -75,7 +75,7 @@ _Exemplo:_
 
 _Exemplo:_
 
-```
+```html
 Meu texto em <b>Negrito</b>
 ```
 
@@ -90,7 +90,7 @@ Meu texto em <b>Negrito</b>
 
 _Exemplo:_
 
-```
+```html
 Meu texto em <i>Itálico</i>
 ```
 
@@ -105,7 +105,7 @@ Meu texto em <i>Itálico</i>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <ins>Sublinhado</ins>
 ```
 
@@ -120,7 +120,7 @@ Meu texto <ins>Sublinhado</ins>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <del>Riscado</del>
 ```
 
@@ -135,7 +135,7 @@ Meu texto <del>Riscado</del>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <small>Pequeno</small>
 ```
 
@@ -146,7 +146,7 @@ Meu texto <small>Pequeno</small>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <sup>Acima</sup>
 ```
 
@@ -161,7 +161,7 @@ Meu texto <sup>Acima</sup>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <sub>Abaixo</sub>
 ```
 
@@ -176,7 +176,7 @@ Meu texto <sub>Abaixo</sub>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <q>Citação</q>
 ```
 
@@ -191,7 +191,7 @@ Meu texto <q>Citação</q>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <p>Parágrafo</p>
 ```
 
@@ -206,7 +206,7 @@ Meu texto <p>Parágrafo</p>
 
 _Exemplo:_
 
-```
+```html
 Meu texto <br />Quebra de Linha
 ```
 
@@ -223,7 +223,7 @@ Meu texto <br />Quebra de Linha
 
 _Exemplo:_
 
-```
+```html
 <h1>Meu Titulo H1</h1> 
 <h2>Meu Titulo H2</h2> 
 <h3>Meu Titulo H3</h3> 
@@ -242,7 +242,7 @@ _Saída:_
 
 _Exemplo:_
 
-```
+```html
 Linha Horizontal<hr /> 
 ```
 
@@ -257,7 +257,7 @@ Linha Horizontal<hr />
 
 _Exemplo:_
 
-```
+```html
 <span>Texto Span</span> 
 ```
 
@@ -273,7 +273,7 @@ _Saída:_
 
 _Exemplo:_
 
-```
+```html
 <bdo dir="rtl" >Meu Texto</bdo>
 ```
 
