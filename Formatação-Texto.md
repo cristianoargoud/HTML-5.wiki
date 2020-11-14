@@ -57,6 +57,8 @@ _Exemplo:_
 * `<meta>` - elemento opcional. Ele indica ao navegador algumas informações sobre o documento; 
 * `<body>` - é o corpo do documento.
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Comentários
 * Para incluir comentários utilize `<!--` para abrir o comentário e `-->` para fechar.
 
@@ -65,6 +67,8 @@ _Exemplo:_
 ```
 <!-- nada aqui será interpretado pelo navegador -->
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Negrito
 * Deixa o texto em negrito. A tag semântica do negrito é: `<strong>`.
@@ -79,6 +83,8 @@ _Saída:_
 
 Meu texto em <b>Negrito</b>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Itálico
 * Deixa o texto em itálico. A tag semântica do itálico é: `<em>`.
 
@@ -91,6 +97,8 @@ Meu texto em <i>Itálico</i>
 _Saída:_
 
 Meu texto em <i>Itálico</i>
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Sublinhado
 * Deixa o texto sublinhado. Indica um texto que foi inserido.
@@ -105,6 +113,8 @@ _Saída:_
 
 Meu texto <ins>Sublinhado</ins>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Riscado
 * Deixa o texto riscado.
 
@@ -118,6 +128,8 @@ _Saída:_
 
 Meu texto <del>Riscado</del>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Pequeno
 * Deixa um texto pequeno.
 
@@ -126,6 +138,8 @@ _Exemplo:_
 ```
 Meu texto <small>Pequeno</small>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Acima
 * Deixa o texto um pouco acima do texto comum.
@@ -140,6 +154,8 @@ _Saída:_
 
 Meu texto <sup>Acima</sup>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Abaixo
 * Deixa o texto um pouco abaixo do texto comum.
 
@@ -152,6 +168,8 @@ Meu texto <sub>Abaixo</sub>
 _Saída:_
 
 Meu texto <sub>Abaixo</sub>
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Citação
 * Marca uma citação.
@@ -166,6 +184,8 @@ _Saída:_
 
 Meu texto <q>Citação</q>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Parágrafo
 * Define um parágrafo.
 
@@ -179,6 +199,8 @@ _Saída:_
 
 Meu texto <p>Parágrafo</p>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Quebra de Linha
 * Indica que o navegador deve pular uma linha. 
 
@@ -191,6 +213,8 @@ Meu texto <br />Quebra de Linha
 _Saída:_
 
 Meu texto <br />Quebra de Linha
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Títulos
 * Define um título de um texto.
@@ -211,6 +235,8 @@ _Saída:_
 <h2>Meu Titulo H2</h2> 
 <h3>Meu Titulo H3</h3> 
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Linha Horizontal
 * Imprime uma linha horizontal, utilizada para definir uma mudança no conteúdo.
 
@@ -224,6 +250,8 @@ _Saída:_
 
 Linha Horizontal<hr /> 
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Span
 * Define uma seção no texto. Não tem efeito na formatação, utilizado muito com o CSS.
 
@@ -236,6 +264,8 @@ _Exemplo:_
 _Saída:_
 
 <span>Texto Span</span> 
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ##  Bdo
 * Podemos utilizar para definir que o texto deverá ser renderizado em uma determinada direção.
