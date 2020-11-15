@@ -6,7 +6,7 @@
 
 [3. Download de Arquivos](#download-de-arquivos) 
 
-[4. Âncora](#%C3%82ncora)
+[4. Âncoras](#%C3%82ncoras)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
@@ -61,7 +61,7 @@ _Exemplo:_
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Âncora
+## Âncoras
 * Outro uso muito poderoso da tag <a> é a criação de âncoras na página.
 * Ao clicar em um link a página irá rolar até o conteúdo marcado com a âncora.
 * Para isso, basta passar um atributo “id” com um nome para o elemento que se quer localizar, e passar esse nome no href com “#”.
