@@ -61,7 +61,7 @@ _Exemplo:_
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-## Âncoras
+## Ancoras
 * Outro uso muito poderoso da tag <a> é a criação de âncoras na página.
 * Ao clicar em um link a página irá rolar até o conteúdo marcado com a âncora.
 * Para isso, basta passar um atributo “id” com um nome para o elemento que se quer localizar, e passar esse nome no href com “#”.
