@@ -114,7 +114,7 @@ _Saída:_
 * Para representar o progresso utiliza-se a tag `<progress>`.
 * Passar o valor total do progresso no atributo “max”, e o valor do progresso em “value”.
 
-_Exemplo:_
+_Exemplo Progress:_
 
 ```html
 <progress value="30" max="100" ></progress>
@@ -122,5 +122,79 @@ _Exemplo:_
 
 _Saída:_
 
-<progress value="30" max="100" ></progress>
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/meter.png)
+
+* É possível indicar quais valores são considerados altos e baixos com os atributos "high" e "low".
+
+_Exemplo Meter:_
+
+```html
+<meter value="30" max="100" low="0" high="90"></meter>
+```
+
+_Saída:_
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/meterlow.png)
+
+
+## Table
+* Para iniciar uma tabela utilizamos a tag `<table>`.
+* Linhas são definidas pela tag `<tr>`.
+* Dentro de cada linha temos as colunas, que são definidas pela tag `<td>`.
+* Opcionalmente caso queira definir melhor a separação do cabeçalho e o corpo da tabela, pode-se utilizar as tags `<thead>` e `<tbody>`. 
+* Para indicar o título de uma tabela, utiliza-se a tag `<th>` no lugar de `<td>`.
+
+_Exemplo:_
+
+```html
+<table>
+  <thead>
+  <tr>
+    <th>Nome</th>
+    <th>Sobrenome</th>
+    <th>Idade</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>João</td>
+    <td>Silva</td>
+    <td>28</td>
+  </tr>
+  <tr>
+    <td>Maria</td>
+    <td>Souza</td>
+    <td>23</td>
+  </tr>
+  </tbody>
+</table>
+```
+
+_Saída:_
+
+<table>
+  <thead>
+  <tr>
+    <th>Nome</th>
+    <th>Sobrenome</th>
+    <th>Idade</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>João</td>
+    <td>Silva</td>
+    <td>28</td>
+  </tr>
+  <tr>
+    <td>Maria</td>
+    <td>Souza</td>
+    <td>23</td>
+  </tr>
+  </tbody>
+</table>
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
