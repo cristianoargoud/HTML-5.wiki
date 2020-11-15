@@ -1,3 +1,16 @@
+# Índice
+
+[1. Links para Arquivos](#links-para-arquivos)
+
+[2. Links para Páginas](#links-para-p%C3%A1ginas) 
+
+[3. Download de Arquivos](#download-de-arquivos) 
+
+[4. Âncora](#%C3%82ncora)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
+
+
 ## Links para Arquivos
 * Utiliza-se a tag `href` para referenciar o link;
 
@@ -12,6 +25,7 @@ _Saída:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/href01.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Links para Páginas
 * Em href também podemos passar links de outros sites, como:
@@ -34,6 +48,8 @@ _Exemplo:_
 <a href="google.com" target="_blank" >Google</a>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Download de Arquivos
 * Se quisermos fazer download de algum arquivo, podemos passar o endereço do arquivo em `href` e passar para a tag `<a>` o atributo “download”.
 
@@ -42,6 +58,8 @@ _Exemplo:_
 ```html
 <a download href="contatos.txt" >Download Contatos</a>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Âncora
 * Outro uso muito poderoso da tag <a> é a criação de âncoras na página.
@@ -58,3 +76,7 @@ _Exemplo:_
     Texto exemplo para referenciar um link
   </p>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
