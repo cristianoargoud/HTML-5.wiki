@@ -6,7 +6,7 @@
 
 [3. Download de Arquivos](#download-de-arquivos) 
 
-[4. Âncoras](#%C3%82ncoras)
+[4. Âncoras](#Âncoras)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
