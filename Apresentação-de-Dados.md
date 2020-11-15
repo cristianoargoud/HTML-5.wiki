@@ -1,34 +1,14 @@
 # Índice
 
-[1. Documento HTML 5 Básico](#documento-html-5-b%C3%A1sico)
+[1. Listas Ordenadas](#listas-ordenadas)
 
-[2. Comentários](#coment%C3%A1rios) 
+[2. Listas não Ordenadas](#listas-n%C3%A3o-ordenadas) 
 
-[3. Negrito](#negrito) 
+[3. Listas de Descrição](#listas-de-descri%C3%A7%C3%A3o) 
 
-[4. Itálico](#it%C3%A1lico)
+[4. Progress e Meter](#progress-e-meter)
 
-[5. Sublinhado](#sublinhado)
-
-[6. Riscado](#riscado)
-
-[7. Pequeno](#pequeno)
-
-[8. Acima](#acima)
-
-[9. Abaixo](#abaixo)
-
-[10. Citação](#cita%C3%A7%C3%A3o)
-
-[11. Parágrafo](#par%C3%A1grafo)
-
-[12. Quebra de Linha](#quebra-de-linha)
-
-[13. Títulos](#t%C3%ADtulos)
-
-[13. Span](#span)
-
-[14. Bdo](#bdo)
+[5. Table](#table)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
@@ -64,6 +44,8 @@ _Saída:_
   <li>JavaScript</li>
 </ol>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Listas Não Ordenadas
 * Indica uma lista ordenada sem números.
 
@@ -84,6 +66,8 @@ _Saída:_
   <li>CSS</li>
   <li>JavaScript</li>
 </ul>
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Listas de Descrição
 * Essas listas são formadas pela tag `<dl>`
@@ -110,6 +94,8 @@ _Saída:_
   <dd>- Cascading Style Sheet</dd>
 </dl>
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Progress e Meter
 * Para representar o progresso utiliza-se a tag `<progress>`.
 * Passar o valor total do progresso no atributo “max”, e o valor do progresso em “value”.
@@ -135,6 +121,8 @@ _Exemplo Meter:_
 _Saída:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/meterlow.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 
 ## Table
