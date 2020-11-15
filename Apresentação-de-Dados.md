@@ -115,7 +115,7 @@ _Saída:_
 _Exemplo Meter:_
 
 ```html
-<meter value="30" max="100" low="0" high="90"></meter>
+<meter value="30" max="100" low="40" high="90"></meter>
 ```
 
 _Saída:_
