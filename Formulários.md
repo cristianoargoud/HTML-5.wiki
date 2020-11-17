@@ -38,7 +38,7 @@
 
 [20. Button, Submit e Reset](#button-submit-e-reset)
 
-[21. Select e DataList(#select-e-datalist)
+[21. Select e DataList](#select-e-datalist)
 
 [22. FieldSet e Legend](#fieldset-e-legend)
 
@@ -59,6 +59,8 @@ _Exemplo:_
 </form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## accept-charset
 * É utilizado para definir qual o charset será utilizado pelo formulário. Por exemplo: utf-8
 
@@ -67,6 +69,8 @@ _Exemplo:_
 ```html
 <form accept-charset="utf-8"></form>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## autocomplete
 * Utilizado para sugerir valores para o que estamos digitando, com base em valores que foram digitados anteriormente. 
@@ -79,6 +83,8 @@ _Exemplo:_
 </form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## action
 * Este atributo especifica para onde os dados do formulário serão enviados. Normalmente será o link de uma página no servidor:
 
@@ -88,6 +94,8 @@ _Exemplo:_
 <form action="http://www.servidor.com.br/cadastro/usuario.php"></form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## method
 * Especifica o método do HTTP que será utilizado para a submissão (get ou post).
 
@@ -96,6 +104,8 @@ _Exemplo:_
 ```html
 <form action="http://www.servidor.com.br/cadastro/usuario.php" method="post"></form>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## enctype
 * Especifica quando os dados do formulário precisam ser codificados antes de serem enviados ao servidor.
@@ -107,6 +117,8 @@ _Exemplo:_
 <form action="http://www.servidor.com.br/cadastro/usuario.php" method="post" enctype="multipart/form-data"></form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## novalidate
 * Impede a validação dos campos antes da submissão.
 
@@ -116,6 +128,8 @@ _Exemplo:_
 <form novalidate></form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## target
 * Assim como na tag <a>, o target indica onde a página de destino será aberta.
 
@@ -124,6 +138,8 @@ _Exemplo:_
 ```html
 <form target="_blank"></form>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Inputs de Texto
 * Para escrever um pequeno texto é utilizado a tag `<input />`. Note que ela não tem uma tag de fechamento, ela mesma se fecha.
@@ -141,6 +157,8 @@ _Exemplo:_
    * **disabled** - deixa o campo desabilitado;
    * **readonly** - impede edições no campo, permitindo apenas que o usuário leia o valor.
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Text Area
 * Para permitir que o usuário escreva mais de uma linha, utilize a tag `<textarea></textarea>`
 * No "textarea" pode-se passar os atributos `rows` e `cols` para indicar quantas linhas e colunas o campo irá exibir.
@@ -150,6 +168,8 @@ _Exemplo:_
 ```html
 <textarea>Meu Texto</textarea>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Email, Search e Url
 * Em dispositivos que exibem teclado na tela, como smartphones e tablets, esses tipos fazem com que o teclado exibido seja diferente. 
@@ -164,6 +184,8 @@ _Exemplo:_
 <input type="url" />
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Number
 * Indica um campo do tipo número. 
 * Em computadores o campo fica com botões para aumentar e diminuir o número.
@@ -174,6 +196,8 @@ _Exemplo:_
 ```html
 <input type="number" />
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Radio Button
 * Cria um Radio Button, onde pode ser selecionada apenas uma opção.
@@ -188,6 +212,8 @@ _Exemplo:_
 </form>
 ```
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## CheckBox
 * o CheckBox serve para selecionar mais de uma opção.
 
@@ -201,6 +227,8 @@ _Exemplo:_
   <input type="checkbox" name="cor3" /> Amarelo
 </form>
 ```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Date, Time, Datetime-local, Month e Week
 * Serve para selecionar datas e tempo.
@@ -255,6 +283,8 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/week.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## Range
 * Permite escolher um valor entre os valores mínimo e máximo passados.
 
@@ -265,6 +295,8 @@ _Exemplo:_
 ```
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/range.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Color
 * Abre uma paleta de cores para a seleção de uma cor.
@@ -277,6 +309,8 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/color.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## File
 * Permite que a seleção de um arquivo.
 
@@ -287,6 +321,8 @@ _Exemplo:_
 ```
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/file.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Button, Submit e Reset
 * Esses tipos criam um botão.
@@ -301,6 +337,8 @@ _Exemplo:_
     * **“reset”** -  serve para reiniciar o formulário. _(Cuidado, pois ao clicar o formulário inteiro será apagado!)_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/botao.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Select e DataList
 * A tag `<select>` nos permite criar uma lista onde podemos selecionar um item.
@@ -337,6 +375,8 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/datalist.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
 ## FieldSet e Legend
 * Serve para criar um campo dentro do formulário para poder melhor organizar os campos.
 * A tag `<legend>` serve para dar um título à seção.
@@ -350,8 +390,9 @@ _Exemplo:_
   Email: <input type="text"><br>
 </fieldset>
 ```
-
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/fieldset.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Label
 * A tag `<label>` serve para dar nomes aos campos.
@@ -368,6 +409,8 @@ _Exemplo:_
 ```
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/label.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Output
 * Esse campo serve para exibir a saída de alguma entrada.
@@ -390,11 +433,8 @@ _Exemplo:_
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/output.png)
 
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
-
-
-
-
-
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
 
