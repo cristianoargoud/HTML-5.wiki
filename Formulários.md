@@ -1,3 +1,50 @@
+# Índice
+
+[1. Estrutura Básica](#estrutura-b%C3%A1sica)
+
+[2. Accept-charset](#accept-charset) 
+
+[3. Autocomplete](#autocomplete) 
+
+[4. Action](#action)
+
+[5. Method](#method)
+
+[7. Enctype](#enctype)
+
+[8. Novalidate](#novalidate)
+
+[9. Target](#target)
+
+[10. Inputs de Texto](#inputs-de-texto)
+
+[11. Text Area](#text-area)
+
+[12. Email, Search e Url](#email-search-e-url)
+
+[13. Number](#number)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[5. Table](#table)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
+
+***
+Number, Radio Button, CheckBox, Date, Time, Datetime-local, Month e Week, Range, Color, File, Button, Submit e Reset, Select e DataList, FieldSet e Legend, Label, Output
+
+
+
 ## Estrutura Básica
 * A tag de formulário `<form>` pode aceitar vários tipos de atributos, com os quais poderemos, por exemplo, configurar como o formulário irá enviar as informações digitadas para o servidor.
 
