@@ -44,6 +44,8 @@
 
 [23. Label](#label)
 
+[24. Output](#output)
+
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
 ***
