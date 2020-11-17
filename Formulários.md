@@ -24,26 +24,29 @@
 
 [13. Number](#number)
 
-[5. Table](#table)
+[14. Radio Button](#radio-button)
 
-[5. Table](#table)
+[15. CheckBox](#checkbox)
 
-[5. Table](#table)
+[16. Date, Time, Datetime-local, Month e Week](#date-time-datetime-local-month-e-week)
 
-[5. Table](#table)
+[17. Range](#range)
 
-[5. Table](#table)
+[18. Color](#color)
 
-[5. Table](#table)
+[19. File](#file)
 
-[5. Table](#table)
+[20. Button, Submit e Reset](#button-submit-e-reset)
+
+[21. Select e DataList(#select-e-datalist)
+
+[22. FieldSet e Legend](#fieldset-e-legend)
+
+[23. Label](#label)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
 ***
-Number, Radio Button, CheckBox, Date, Time, Datetime-local, Month e Week, Range, Color, File, Button, Submit e Reset, Select e DataList, FieldSet e Legend, Label, Output
-
-
 
 ## Estrutura Básica
 * A tag de formulário `<form>` pode aceitar vários tipos de atributos, com os quais poderemos, por exemplo, configurar como o formulário irá enviar as informações digitadas para o servidor.
