@@ -205,6 +205,140 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/week.png)
 
+## Range
+* Permite escolher um valor entre os valores mínimo e máximo passados.
+
+_Exemplo:_
+
+```html
+<input type="range" min="0" max="10" />
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/range.png)
+
+## Color
+* Abre uma paleta de cores para a seleção de uma cor.
+
+_Exemplo:_
+
+```html
+<input type="color" />
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/color.png)
+
+## File
+* Permite que a seleção de um arquivo.
+
+_Exemplo:_
+
+```html
+<input type="file" />
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/file.png)
+
+## Button, Submit e Reset
+* Esses tipos criam um botão.
+
+_Exemplo:_
+
+```html
+<input type="button" value="Botão" />
+```
+* Parâmetros Adicionais:
+    * **“submit”** -  é usado para enviar o formulário.
+    * **“reset”** -  serve para reiniciar o formulário. _(Cuidado, pois ao clicar o formulário inteiro será apagado!)_
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/botao.png)
+
+## Select e DataList
+* A tag `<select>` nos permite criar uma lista onde podemos selecionar um item.
+* Cada uma das opções é criada pela tag `<option>`.
+* O atributo `value` da tag `<option>` é o valor a ser enviado ao servidor, e o valor escrito dentro da tag é o que será exibido ao usuário.
+
+_Exemplo:_
+
+```html
+<select>
+  <option value="html">HTML 5</option>
+  <option value="css">CSS 3</option>
+  <option value="js">JavaScript</option>
+</select>
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/select.png)
+
+* Com a tag `DataList` é possível um efeito parecido, mas ela funciona em conjunto com a tag `input`.
+* A tag `<datalist>` também recebe um conjunto de `<option>`, mas ela também tem um id para identificá-la.
+
+_Exemplo:_
+
+```html
+<input list="browsers" name="browser">
+  <datalist id="browsers">
+    <option value="Internet Explorer">
+    <option value="Firefox">
+    <option value="Chrome">
+    <option value="Opera">
+    <option value="Safari">
+  </datalist>
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/datalist.png)
+
+## FieldSet e Legend
+* Serve para criar um campo dentro do formulário para poder melhor organizar os campos.
+* A tag `<legend>` serve para dar um título à seção.
+
+_Exemplo:_
+
+```html
+<fieldset>
+  <legend>Cadastro</legend>
+  Nome: <input type="text"><br>
+  Email: <input type="text"><br>
+</fieldset>
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/fieldset.png)
+
+## Label
+* A tag `<label>` serve para dar nomes aos campos.
+* Se passar o id do `input` no atributo `“for”`, indica ao navegador que o Label é referente àquele campo. 
+* Quando o usuário clicar no texto do Label, o input receberá o foco, permitindo que o usuário já entre com os dados.
+
+_Exemplo:_
+
+```html
+<form autocomplete="on">
+  <label for="email">Email</label>
+  <input type="text" id="email">
+</form>
+```
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/label.png)
+
+## Output
+* Esse campo serve para exibir a saída de alguma entrada.
+
+_Exemplo:_
+
+```html
+<form oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+0 <input type="range" id="a" value="50"> 100
++
+<input type="number" id="b" value="50">
+=
+<output name="x" for="a b"></output>
+</form>
+```
+
+* Neste exemplo, foi utilizado o range e um campo de número que o usuário pode mudar à vontade.
+* Conforme os valores forem alterados, o campo output exibe o resultado da soma realizada em JavaScript.
+
+![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/output.png)
+
 
 
 
