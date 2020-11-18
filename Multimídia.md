@@ -1,3 +1,17 @@
+# Índice
+
+[1. Imagens](#imagens)
+
+[2. Figure e FigureCaption](#figure-e-figurecaption) 
+
+[3. Audio](#audio) 
+
+[4. Video](#video)
+
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
+
+***
+
 ## Imagens
 * O atributo `alt` serve para descrever uma imagem. Essa descrição será exibida caso haja algum problema ao carregar a imagem.
 * Para alterar as dimensões da imagem utiliza-se os atributos width e height.
@@ -9,6 +23,8 @@ _Exemplo:_
 ```
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/html52.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Figure e FigureCaption
 * A tag `<figure>` é utilizado para marcar uma foto.
@@ -24,6 +40,8 @@ _Exemplo:_
 ```
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/html53.png)
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Audio
 * O atributo `controls` indica que os controles, como play/pause, devem ser exibidos.
@@ -42,6 +60,7 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/audio.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
 ## Video
 * A tag `<video>` funciona da mesma maneira que a tag `<audio>`, com a diferença que a tag também aceita os atributos width e height para definir largura e altura do vídeo.
@@ -58,4 +77,6 @@ _Exemplo:_
 
 ![Escopo](https://raw.githubusercontent.com/cristianoargoud/HTML-5/main/imagens/video.png)
 
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
+[![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
