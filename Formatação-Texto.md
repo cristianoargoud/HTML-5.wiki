@@ -40,10 +40,10 @@ _Exemplo:_
 
 ```html
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
 <head>
     <title>Título</title>
-    <meta charset="utf-8" />
+    <meta charset="UTF-8" />
 </head>
 <body>
 
@@ -52,6 +52,7 @@ _Exemplo:_
 ```
 * `<!DOCTYPE html>` - indica ao navegador que este é um documento HTML5;
 * `<html>` - elemento raiz de uma página HTML;
+    * `lang="pt-br"` - define o tipo de linguagem da página;
 * `<head>` - elemento onde colocamos informações sobre o documento;
 * `<title>` - indica o título da página. Esse título aparece na aba do navegador;
 * `<meta>` - elemento opcional. Ele indica ao navegador algumas informações sobre o documento; 
