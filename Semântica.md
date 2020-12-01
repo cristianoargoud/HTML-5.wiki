@@ -4,7 +4,7 @@
 
 [2. Abbr](#accept-charset) 
 
-[3. Autocomplete](#autocomplete) 
+[3. Article](#autocomplete) 
 
 [4. Action](#action)
 
@@ -54,7 +54,7 @@
 * A tag `<div>` serve para alterar o estilo em partes específicas da página e posicionar objetos.
 * A tag `<div>` deve sempre ser estilizada por um arquivo .css, mas para isso é preciso definir um `id` ou `class`.
 
-### Div Id
+### Id
 
 _Exemplo Html:_
 
@@ -71,7 +71,7 @@ _Exemplo CSS:_
 }
 ```
 
-### Div Class
+### Class
 * Esta div também pode ser definida como uma classe.
 
 _Exemplo Html:_
@@ -121,3 +121,31 @@ USA
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
 
+## Article
+* O Elemento HTML `<article>` representa uma composição independente em um documento, página, aplicação, ou site, ou que é destinado a ser distribuido de forma independente ou reutilizável. Este poderia ser o post de um fórum, um artigo de revista ou jornal, um post de um blog, um comentário enviado por um usuário, um gadget ou widget interativos, ou qualquer outra forma de conteúdo independente.
+
+_Exemplo:_
+
+```html
+<article>
+  <h4>Um artigo realmente impressionante</h4>
+  <p>Lotes de texto incrível.</p>
+</article>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Aside
+* O elemento HTML `<aside>` representa uma seção de uma página que consiste de conteúdo que é tangencialmente relacionado ao conteúdo do seu entorno, que poderia ser considerado separado do conteúdo. Essas seções são, muitas vezes, representadas como barras laterais. Elas muitas vezes contem explicações laterais, como a definição de um glossário; conteúdo vagamente relacionado, como avisos; a biografia do autor; ou, em aplicações web, informações de perfil ou links de blogs relacionados.
+
+_Exemplo:_
+
+```html
+<p>Hoje o Google revelou sobre um projeto em desenvolvimento . . . . .</p>
+<aside>
+  Outros posts sobre Google:
+  . . .
+</aside>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
