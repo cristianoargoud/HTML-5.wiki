@@ -1,32 +1,34 @@
 # Índice
 
-[1. Div](#estrutura-b%C3%A1sica)
+[1. Div](#div)
 
-[2. Abbr](#accept-charset) 
+[2. Abbr](#abbr) 
 
-[3. Article](#autocomplete) 
+[3. Address](#address) 
 
-[4. Aside](#action)
+[4. Article](#article) 
 
-[5. Code](#method)
+[5. Aside](#aside)
 
-[7. Details e Summary](#enctype)
+[6. Code](#code)
 
-[8. Dfn](#novalidate)
+[7. Details e Summary](#details-e-summary)
 
-[9. Dialog](#target)
+[8. Dfn](#dfn)
 
-[10. Footer](#inputs-de-texto)
+[9. Dialog](#dialog)
 
-[11. Header](#text-area)
+[10. Footer](#footer)
 
-[12. Main](#email-search-e-url)
+[11. Header](#header)
 
-[13. Nav](#number)
+[12. Main](#main)
 
-[14. Section](#radio-button)
+[13. Nav](#nav)
 
-[15. Time](#checkbox)
+[14. Section](#section)
+
+[15. Time](#time)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
