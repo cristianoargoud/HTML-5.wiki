@@ -18,33 +18,15 @@
 
 [10. Footer](#inputs-de-texto)
 
-[11. Text Area](#text-area)
+[11. Header](#text-area)
 
-[12. Email, Search e Url](#email-search-e-url)
+[12. Main](#email-search-e-url)
 
-[13. Number](#number)
+[13. Nav](#number)
 
-[14. Radio Button](#radio-button)
+[14. Section](#radio-button)
 
-[15. CheckBox](#checkbox)
-
-[16. Date, Time, Datetime-local, Month e Week](#date-time-datetime-local-month-e-week)
-
-[17. Range](#range)
-
-[18. Color](#color)
-
-[19. File](#file)
-
-[20. Button, Submit e Reset](#button-submit-e-reset)
-
-[21. Select e DataList](#select-e-datalist)
-
-[22. FieldSet e Legend](#fieldset-e-legend)
-
-[23. Label](#label)
-
-[24. Output](#output)
+[15. Time](#checkbox)
 
 [![Voltar](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Voltar.png)](./#html-5---desenvolvimento-web-b%C3%A1sico)
 
@@ -238,6 +220,84 @@ _Exemplo:_
   <h1>Título da Página Principal</h1>
   <img src="mdn-logo-sm.png" alt="MDN logo">
 </header>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Main
+* O elemento `<main>` define o conteúdo principal dentro do `<body>` em seu documento ou aplicação. Entende-se como conteúdo principal aquele relacionado diretamente com o tópico central da página ou com a funcionalidade central da aplicação. O mesmo deverá ser único na página, ou seja, dentro do elemento `<main>` não deverão ser incluídas seções da página que sejam comuns a todo o site ou aplicação, tais como mecanismos de navegação, informações de copyright, logotipo e campos de busca (a não ser, é claro,  caso a função principal do documento seja  fazer algum tipo de busca).
+
+_Exemplo:_
+
+```html
+<main>
+  <h1>Maçãs</h1>
+  <p>A maçã é a fruta pomácea da macieira.</p>
+  
+  <article>
+    <h2>Vermelho delicioso</h2>
+    <p>Estas maçãs vermelhas brilhantes são as mais comumente encontradas em muitos supermercados.</p>
+    <p>... </p>
+    <p>... </p>
+  </article>
+
+  <article>
+    <h2>Granny Smith</h2>
+    <p>Essas suculentas maçãs verdes, são um ótimo recheio para torta de maçã.</p>
+    <p>... </p>
+    <p>... </p>
+  </article>
+
+</main>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Nav
+* O Elemento HTML de Navegação `<nav>` representa uma seção de uma página que aponta para outras páginas ou para outras áreas da página, ou seja, uma seção com links de navegação.
+
+_Exemplo:_
+
+```html
+<nav>
+  <ul>
+    <li><a href="#">Página inicial</a></li>
+    <li><a href="#">Sobre</a></li>
+    <li><a href="#">Contato</a></li>
+  </ul>
+</nav> 
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Section
+* O elemento HTML `<section>` representa uma seção genérica contida em um documento HTML, geralmente com um título, quando não existir um elemento semântico mais específico para representá-lo.
+* Por exemplo, um menu de navegação deve estar dentro um elemento `<nav>`, mas uma lista de resultados de pesquisa ou a exibição de um mapa e seus controles não possuem elementos específicos, e podem ser colocados dentro de uma <section>.
+
+    * Cada `<section>` deve ser identificado, geralmente incluindo um cabeçalho (elemento `<h1>-<h6>`) como um filho do elemento `<section>`.
+    * Se faz sentido distribuir separadamente o conteúdo de um elemento `<section>`, use um elemento `<article>` em seu lugar.
+    * Não use o elemento `<section>` como um container genérico; para isso que a `<div>` serve, especialmente quando a seção é apenas com propósito de estilização. Uma regra de ouro é ,"usar quando uma seção deve aparecer logicamente na estrutura de um documento".
+
+_Exemplo:_
+
+```html
+<section>
+  <h1>Cabeçalho</h1>
+  <p>Um monte de conteúdo incrível</p>
+</section>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Time
+* Essa tag é utilizada no meio de textos, e define data/hora.
+* Pode ser utilizado para que softwares encontrem facilmente datas nos documentos, podendo utilizá-las para melhorar pesquisas ou se oferecer para guardar aquela data em alguma agenda.
+* O conteúdo da tag é o tempo apresentado ao usuário, o que ele irá ler. A tag também pode receber o atributo datetime, que representa essa mesma data/hora no formato que computadores entendam.
+
+_Exemplo:_
+
+```html
+<p>O evento irá ocorrer em <time datetime="2017-07-07 21:00">7 de julho de 2017 às 9 da noite</time>.</p>
 ```
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
