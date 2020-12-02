@@ -8,15 +8,15 @@
 
 [4. Aside](#action)
 
-[5. Method](#method)
+[5. Code](#method)
 
-[7. Enctype](#enctype)
+[7. Details e Summary](#enctype)
 
-[8. Novalidate](#novalidate)
+[8. Dfn](#novalidate)
 
-[9. Target](#target)
+[9. Dialog](#target)
 
-[10. Inputs de Texto](#inputs-de-texto)
+[10. Footer](#inputs-de-texto)
 
 [11. Text Area](#text-area)
 
@@ -146,6 +146,98 @@ _Exemplo:_
   Outros posts sobre Google:
   . . .
 </aside>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Code
+* O elemento HTML `<code>` apresenta seu conteúdo estilizado de maneira a indicar que o texto é um pequeno fragmento de código. Por padrão, o conteúdo é exibido utilizando a fonte monoespaçada.
+
+_Exemplo HTML:_
+
+```html
+<p>The <code>push()</code> method adds one or more elements to the end of an array and returns the new length of the array.</p>
+```
+
+_Exemplo CSS:_
+
+code {
+```html
+    background-color: #eee;
+    border-radius: 3px;
+    font-family: courier, monospace;
+    padding: 0 3px;
+}
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+
+## Details e Summary
+* A tag `<details>` serve para acrescentar detalhes adicionais sobre algo, mas essa informação fica escondida, sendo exibida apenas quando o usuário clicar para ler.
+A tag `<summary>` serve para exibir um título para o `<details>`, que ficará sempre visível.
+ 
+_Exemplo:_
+
+```html
+<details>
+  <summary>Alguns detalhes</summary>
+  <p>Mais informações sobre os detalhes.</p>
+</details>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Dfn
+* O elemento `<dfn>` representa uma instância de definição de um termo.
+
+_Exemplo:_
+
+```html
+<!-- Define "A Internet" -->
+<p><dfn id="def-internet">A Internet</dfn> é um sistema global de redes interconectadas que usam o Internet Protocol Suite (TCP/IP) para servir bilhões de usuários no mundo todo.
+</p>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Dialog
+* A tão esperada tag `<dialog>` serve para criarmos modais (aquelas janelinhas que abrem em cima do conteúdo principal).
+* Por padrão, o conteúdo da tag `<dialog>` fica escondido. Quando colocamos o atributo “open”, o conteúdo aparece, centralizado na tela e flutuando sobre o conteúdo.
+
+_Exemplo:_
+
+```html
+<dialog open>
+  <p>Olá para todos!</p>
+</dialog>
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Footer
+* Define um rodapé para o documento ou seção.
+
+_Exemplo:_
+
+```html
+<footer>
+  Algumas informações de copyright ou talvez alguma informação do autor de um <article>?
+</footer> 
+```
+
+[![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
+
+## Header
+* O elemento `<header>` representa um grupo de suporte introdutório ou navegacional. Pode conter alguns elementos de cabeçalho mas também outros elementos como um logo, seções de cabeçalho, formulário de pesquisa, e outros.
+
+_Exemplo:_
+
+```html
+<header>
+  <h1>Título da Página Principal</h1>
+  <img src="mdn-logo-sm.png" alt="MDN logo">
+</header>
 ```
 
 [![Escopo](https://raw.githubusercontent.com/cristianoargoud/PHP-7/main/imagens/Topo.png)](#)
